@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+
+# Build
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# IDE
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
